@@ -27,9 +27,3 @@ Unlike classic Tic-Tac-Toe where the grid fills up and ends in a draw, **players
 
 ---
 
-## 💻 How to Run Locally
-
-If you want to pull this code down and run it on your own environment:
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/elsastiny/Tic-Tac-Toe-infinite.git](https://github.com/elsastiny/Tic-Tac-Toe-infinite.git)
